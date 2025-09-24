@@ -1,0 +1,6 @@
+# CODEOWNERS file for GitHub repository
+
+# Assign ownership for dir1 and file1 in project root to alex-sentsiurou
+/dir1/ @alex-sentsiurou
+/file1 @alex-sentsiurou
+*.js @alex-sentsiurou
